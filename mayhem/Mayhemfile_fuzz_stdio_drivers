@@ -1,0 +1,10 @@
+project: savantenvs/lpac
+target: fuzz_stdio_drivers
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stdio_drivers/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_stdio_drivers
+    libfuzzer: true
+    timeout: 5

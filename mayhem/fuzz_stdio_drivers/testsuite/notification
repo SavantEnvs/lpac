@@ -1,0 +1,6 @@
+{"type":"apdu","payload":{"ecode":0}}
+{"type":"apdu","payload":{"ecode":1}}
+{"type":"apdu","payload":{"ecode":0,"data":"BF2B0FA00DBF2F0A8001018105736D2E636F9000"}}
+{"type":"http","payload":{"rcode":204,"rx":"7b7d"}}
+{"type":"apdu","payload":{"ecode":0}}
+{"type":"apdu","payload":{"ecode":0}}

@@ -1,0 +1,10 @@
+project: savantenvs/lpac
+target: fuzz_download
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_download/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_download
+    libfuzzer: true
+    timeout: 5

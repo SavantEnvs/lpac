@@ -1,0 +1,10 @@
+project: savantenvs/lpac
+target: fuzz_es8p_metadata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_es8p_metadata/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_es8p_metadata
+    libfuzzer: true
+    timeout: 5
